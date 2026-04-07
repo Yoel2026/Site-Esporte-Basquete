@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    background-color: #ffffff;
+}
+
+p {
+    color: #333;
+}
+
+.destaque {
+    font-weight: bold;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+#destaque {
+    color: red;
+}
+
+th {
+    background-color: orange;
+    color: white;
+}
+
+td {
+    padding: 5px;
+}
